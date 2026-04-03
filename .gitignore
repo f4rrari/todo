@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VSCode
+.vscode/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Java / Kotlin / Gradle
+backend/.gradle/
+backend/build/
+
+# SQLite
+backend/todo.db
+backend/*.db
+backend/*.db-journal
+
+# Logs
+*.log
