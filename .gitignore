@@ -10,17 +10,17 @@ out/
 .vscode/
 
 # Node
-frontend/node_modules/
-frontend/dist/
+todo-frontend/node_modules/
+todo-frontend/dist/
 
 # Java / Kotlin / Gradle
-backend/.gradle/
-backend/build/
+todo-backend/.gradle/
+todo-backend/build/
 
 # SQLite
-backend/todo.db
-backend/*.db
-backend/*.db-journal
+todo-backend/todo.db
+todo-backend/*.db
+todo-backend/*.db-journal
 
 # Logs
 *.log
